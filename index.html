@@ -1,0 +1,324 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Image Downloader: Bulk &amp; SVG — Safari Image, Vector &amp; ZIP Saver</title>
+  <meta name="description" content="Download full-resolution srcset photos, CSS background images, OpenGraph icons, and standalone inline &lt;svg&gt; vectors in Safari — and export local .zip bundles with zero tracking." />
+  <link rel="canonical" href="https://geometry-dash-4all.github.io/image-downloader-site/" />
+  <meta property="og:title" content="Image Downloader: Bulk &amp; SVG for Safari" />
+  <meta property="og:description" content="1-click full-res srcset discovery, CSS backgrounds, standalone SVG extraction, and local .zip batch export in Safari on Mac, iPhone, and iPad." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://geometry-dash-4all.github.io/image-downloader-site/" />
+  <meta property="og:image" content="https://geometry-dash-4all.github.io/image-downloader-site/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Image Downloader: Bulk &amp; SVG for Safari" />
+  <meta name="twitter:image" content="https://geometry-dash-4all.github.io/image-downloader-site/og-image.png" />
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="stylesheet" href="style.css" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Image Downloader: Bulk & SVG",
+    "operatingSystem": "macOS, iOS, iPadOS",
+    "applicationCategory": "UtilitiesApplication",
+    "softwareVersion": "1.0.0",
+    "offers": {
+      "@type": "Offer",
+      "price": "2.99",
+      "priceCurrency": "USD"
+    },
+    "url": "https://geometry-dash-4all.github.io/image-downloader-site/",
+    "image": "https://geometry-dash-4all.github.io/image-downloader-site/og-image.png",
+    "description": "100% on-device Safari Web Extension and native Asset Vault Companion App for discovering full-resolution srcset photos, CSS backgrounds, OpenGraph icons, and standalone inline SVG vectors, with local .zip batch export."
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How does Image Downloader build .zip bundles without external servers?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Image Downloader includes a zero-dependency pure JavaScript and Swift PKZIP Store-mode archive builder with IEEE 802.3 CRC32 checksums, creating valid .zip bundles completely locally inside Safari and the Companion App."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does it detect full-resolution srcset images and inline SVG elements?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. It parses responsive srcset and picture source attributes (including CDN URLs with transform commas), lazy data-src attributes, computed CSS background-image styles, OpenGraph/favicon tags, and serializes standalone SVG XML with xmlns."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does Image Downloader collect any browsing data?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Never. Everything runs 100% on-device with Data Not Collected privacy and a one-time Universal Purchase across Mac, iPhone, and iPad."
+        }
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div class="wrap">
+    <header class="nav">
+      <a class="nav-brand" href="index.html">
+        <img src="icon.png" alt="Image Downloader icon" />
+        <span>Image Downloader</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#features">Features</a>
+        <a href="#live-demo">Live Tools</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="pill">v1.0.0 • Safari Web Extension • Mac, iPhone &amp; iPad</div>
+      <h1>Save Full-Res Photos, Inline SVGs &amp; Local .zip Bundles in Safari</h1>
+      <p class="lead">
+        Image Downloader discovers every <code>srcset</code> hi-res photo, <code>&lt;picture&gt;</code> source, CSS <code>background-image</code>, OpenGraph icon, and standalone <code>&lt;svg&gt;</code> vector on any webpage — then filters, renames, and packs them into a clean local <code>.zip</code> archive on-device.
+      </p>
+      <div class="cta-row">
+        <a class="btn primary" href="support.html#install">Set Up in Safari</a>
+        <a class="btn secondary" href="#live-demo">Try Live srcset &amp; SVG Tools</a>
+      </div>
+      <div class="trust-bar">
+        <span>✓ 100% On-Device Processing</span>
+        <span>✓ Data Not Collected</span>
+        <span>✓ One-Time Universal Purchase</span>
+        <span>✓ 8 Languages Localized</span>
+      </div>
+    </section>
+
+    <section class="showcase-grid" aria-label="App and Extension Screenshots">
+      <figure class="card showcase-figure">
+        <img src="assets/preview-1.jpg" alt="Image Downloader Gallery tab showing 3-column thumbnail grid and .zip export" loading="lazy" />
+        <figcaption>Visual 3-Column Gallery: Resolution Badges, Smart Filters &amp; Local .zip Export</figcaption>
+      </figure>
+      <figure class="card showcase-figure">
+        <img src="assets/preview-2.jpg" alt="Image Downloader Dark Mode SVG & Meta tab and Export settings" loading="lazy" />
+        <figcaption>SVG &amp; Meta Inspector: 1-Click Copy SVG XML, Save .svg &amp; Filename Templates</figcaption>
+      </figure>
+      <figure class="card showcase-figure">
+        <img src="assets/preview-3.jpg" alt="Image Downloader Native SwiftUI Companion App on iPad and iPhone" loading="lazy" />
+        <figcaption>Native Asset Vault &amp; SVG Studio Companion App for Mac, iPhone &amp; iPad</figcaption>
+      </figure>
+    </section>
+
+    <div id="features" class="section-head">
+      <h2>Six Asset Extraction Superpowers Built for Safari</h2>
+      <p>Fast, visual, zero-tracking image and vector workflows crafted specifically for macOS, iOS, and iPadOS Safari.</p>
+    </div>
+
+    <section class="grid-3">
+      <article class="card">
+        <div class="card-icon">⊡</div>
+        <h3>Hi-Res <code>srcset</code> Discovery</h3>
+        <p>Automatically resolves the largest pixel width across <code>srcset</code>, <code>&lt;picture&gt;&lt;source&gt;</code>, <code>currentSrc</code>, and lazy <code>data-src</code> / <code>data-original</code> attributes.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">◇</div>
+        <h3>Standalone <code>&lt;svg&gt;</code> Extractor</h3>
+        <p>Detects inline vector graphics, injects <code>xmlns="http://www.w3.org/2000/svg"</code>, strips embedded scripts, renders crisp previews, and copies or saves <code>.svg</code> files.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">▤</div>
+        <h3>CSS Background &amp; Meta Scan</h3>
+        <p>Captures computed CSS <code>background-image: url(...)</code> heroes alongside OpenGraph <code>og:image</code>, <code>twitter:image</code>, and Apple Touch Icons.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">⇣</div>
+        <h3>Pure Local <code>.zip</code> Bundler</h3>
+        <p>Select multiple photos and SVGs in the 3-column grid and export a valid PKZIP archive with CRC32 integrity directly in memory—zero servers.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">⚑</div>
+        <h3>Smart Filters &amp; Templates</h3>
+        <p>Filter by minimum width (<code>≥200</code>, <code>≥600</code>, <code>≥1200</code>), format (Photos, PNG, WebP, SVG), search text, and format names with <code>{site}-{index}-{w}x{h}</code>.</p>
+      </article>
+      <article class="card">
+        <div class="card-icon">◫</div>
+        <h3>Native Asset Vault App</h3>
+        <p>Includes the universal SwiftUI Companion App with an offline Asset Batch Inspector, SVG XML cleaner, and native <code>.zip</code> / <code>.json</code> manifest exporter.</p>
+      </article>
+    </section>
+
+    <section id="live-demo" class="tool-box">
+      <div class="tool-head">
+        <div>
+          <h2>Interactive <code>srcset</code> Best-Res Extractor &amp; SVG Cleaner Demo</h2>
+          <p style="margin:0;color:var(--muted);">Test how Image Downloader picks the highest-resolution <code>srcset</code> candidate and normalizes inline <code>&lt;svg&gt;</code> markup locally.</p>
+        </div>
+        <a class="btn secondary sm" href="support.html#install">Safari Setup Guide →</a>
+      </div>
+
+      <div class="tool-split">
+        <!-- Left Panel: srcset Best-Res Extractor -->
+        <div class="tool-panel">
+          <h3>1. <code>srcset</code> Best-Resolution Extractor</h3>
+          <div class="tool-field">
+            <label for="srcsetInput">Responsive srcset Attribute</label>
+            <textarea id="srcsetInput" rows="3" spellcheck="false">https://cdn.apple-sample.local/img/w=480,q=80/hero.webp 480w, https://cdn.apple-sample.local/img/w=1200,q=85/hero.webp 1200w, https://cdn.apple-sample.local/img/w=2400,q=90/hero.webp 2400w</textarea>
+          </div>
+          <div class="preset-row">
+            <button type="button" class="chip-btn" data-srcpreset="https://cdn.apple-sample.local/img/w=480,q=80/hero.webp 480w, https://cdn.apple-sample.local/img/w=1200,q=85/hero.webp 1200w, https://cdn.apple-sample.local/img/w=2400,q=90/hero.webp 2400w">CDN Commas (2400w)</button>
+            <button type="button" class="chip-btn" data-srcpreset="/assets/card-1x.png 1x, /assets/card-2x.png 2x, /assets/card-3x.png 3x">Retina (3x)</button>
+            <button type="button" class="chip-btn" data-srcpreset="https://photos.sample.local/thumb.jpg 320w, https://photos.sample.local/full.jpg 1920w">Photo (1920w)</button>
+          </div>
+          <div class="tool-out" id="srcsetOut">Analyzing srcset candidates…</div>
+        </div>
+
+        <!-- Right Panel: SVG Cleaner & Minifier -->
+        <div class="tool-panel">
+          <h3>2. Inline <code>&lt;svg&gt;</code> Cleaner &amp; Minifier</h3>
+          <div class="tool-field">
+            <label for="svgInput">Raw Inline &lt;svg&gt; Markup</label>
+            <textarea id="svgInput" rows="3" spellcheck="false"><svg width="64" height="64" viewBox="0 0 64 64"><!-- sample icon --><rect x="6" y="6" width="52" height="52" rx="14" fill="#2563eb"/><path d="M32 18v22m0 0l-9-9m9 9l9-9" stroke="#ffffff" stroke-width="4" stroke-linecap="round" fill="none"/></svg></textarea>
+          </div>
+          <div class="preset-row">
+            <button type="button" class="chip-btn" data-svgpreset='<svg width="64" height="64" viewBox="0 0 64 64"><!-- sample icon --><rect x="6" y="6" width="52" height="52" rx="14" fill="#2563eb"/><path d="M32 18v22m0 0l-9-9m9 9l9-9" stroke="#ffffff" stroke-width="4" stroke-linecap="round" fill="none"/></svg>'>Download Badge</button>
+            <button type="button" class="chip-btn" data-svgpreset='<svg viewBox="0 0 120 48" width="120" height="48"><script>alert(1)</script><path d="M8 34 C 30 8, 52 44, 78 14 S 102 28, 114 16" stroke="#2563eb" stroke-width="5" fill="none"/></svg>'>Strip &lt;script&gt; + xmlns</button>
+          </div>
+          <div class="tool-out" id="svgOut">Cleaning SVG…</div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-head">
+      <h2>Frequently Asked Questions</h2>
+    </div>
+    <section class="faq-grid">
+      <div class="card">
+        <h3>Does Image Downloader upload my images to a server?</h3>
+        <p>Never. Page scanning, <code>srcset</code> resolution, SVG XML serialization, and <code>.zip</code> archive packaging run 100% locally inside Safari on your Apple device.</p>
+      </div>
+      <div class="card">
+        <h3>What image sources are supported?</h3>
+        <p>Standard <code>&lt;img&gt;</code> tags, responsive <code>srcset</code> and <code>&lt;picture&gt;</code> elements, lazy-loaded attributes, CSS <code>background-image</code> styles, OpenGraph/favicon tags, and inline <code>&lt;svg&gt;</code> vectors.</p>
+      </div>
+      <div class="card">
+        <h3>How is Image Downloader licensed?</h3>
+        <p>Image Downloader: Bulk &amp; SVG is a one-time Universal Purchase covering macOS, iOS, and iPadOS with every feature included.</p>
+      </div>
+    </section>
+
+    <footer class="site">
+      <div>
+        <a href="index.html">Home</a>
+        <a href="support.html">Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+      <div>© 2026 Image Downloader: Bulk &amp; SVG.</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      const srcsetIn = document.getElementById('srcsetInput');
+      const srcsetOut = document.getElementById('srcsetOut');
+
+      function parseSrcsetDemo(raw) {
+        const input = (raw || '').trim();
+        if (!input) return [];
+        const tokens = [];
+        let current = '';
+        const parts = input.split(',');
+        for (let i = 0; i < parts.length; i += 1) {
+          current = current ? current + ',' + parts[i] : parts[i];
+          const t = current.trim();
+          const next = i + 1 < parts.length ? parts[i + 1].trim() : '';
+          const hasDesc = /\s+\d+(\.\d+)?[wx]\s*$/i.test(t);
+          const hasImgExt = /\.(?:jpe?g|png|webp|avif|gif|svg|ico)(?:\?[^\s]*)?\s*$/i.test(t);
+          const nextIsUrl = /^(https?:\/\/|\/\/|\/|\.{1,2}\/|data:image\/)/i.test(next);
+          if (i === parts.length - 1 || hasDesc || nextIsUrl || hasImgExt) {
+            if (t) tokens.push(t);
+            current = '';
+          }
+        }
+        const candidates = [];
+        for (const tok of tokens) {
+          const m = tok.match(/^(\S+)(?:\s+(\d+(?:\.\d+)?)(w|x))?$/i);
+          if (!m) continue;
+          const num = m[2] ? parseFloat(m[2]) : 1;
+          const unit = (m[3] || 'x').toLowerCase();
+          candidates.push({
+            url: m[1],
+            label: m[2] ? `${m[2]}${unit}` : '1x',
+            score: unit === 'w' ? num : num * 1000,
+          });
+        }
+        candidates.sort((a, b) => b.score - a.score);
+        return candidates;
+      }
+
+      function runSrcsetDemo() {
+        const list = parseSrcsetDemo(srcsetIn.value);
+        if (!list.length) {
+          srcsetOut.innerHTML = '<span class="tone-danger">Enter at least one srcset candidate (e.g. photo.jpg 1200w).</span>';
+          return;
+        }
+        const best = list[0];
+        srcsetOut.innerHTML =
+          `<span class="tone-good">✓ Highest Resolution Selected (${best.label} • ${list.length} candidates):</span><br/>` +
+          `<code>${best.url}</code>`;
+      }
+
+      srcsetIn.addEventListener('input', runSrcsetDemo);
+      document.querySelectorAll('[data-srcpreset]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          srcsetIn.value = btn.getAttribute('data-srcpreset');
+          runSrcsetDemo();
+        });
+      });
+      runSrcsetDemo();
+
+      const svgIn = document.getElementById('svgInput');
+      const svgOut = document.getElementById('svgOut');
+
+      function runSvgDemo() {
+        const raw = (svgIn.value || '').trim();
+        if (!raw || !/<svg\b/i.test(raw)) {
+          svgOut.innerHTML = '<span class="tone-danger">Paste valid &lt;svg&gt;...&lt;/svg&gt; markup to clean and preview.</span>';
+          return;
+        }
+        let cleaned = raw
+          .replace(/<!--[\s\S]*?-->/g, '')
+          .replace(/<script\b[\s\S]*?<\/script>/gi, '')
+          .replace(/\s{2,}/g, ' ')
+          .replace(/>\s+</g, '><')
+          .trim();
+        if (!/\bxmlns=/.test(cleaned)) {
+          cleaned = cleaned.replace(/<svg\b/i, '<svg xmlns="http://www.w3.org/2000/svg"');
+        }
+        const rawBytes = new TextEncoder().encode(raw).length;
+        const cleanBytes = new TextEncoder().encode(cleaned).length;
+        const dataUri = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(cleaned);
+
+        svgOut.innerHTML =
+          `<span class="tone-good">✓ Standalone SVG Ready (${cleanBytes} bytes vs ${rawBytes} raw):</span><br/>` +
+          `<code>${cleaned.replace(/</g, '&lt;').replace(/>/g, '&gt;')}</code>` +
+          `<div class="svg-preview-box"><img src="${dataUri}" alt="Cleaned SVG preview" width="44" height="44" /><span>Live Rendered Preview</span></div>`;
+      }
+
+      svgIn.addEventListener('input', runSvgDemo);
+      document.querySelectorAll('[data-svgpreset]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          svgIn.value = btn.getAttribute('data-svgpreset');
+          runSvgDemo();
+        });
+      });
+      runSvgDemo();
+    })();
+  </script>
+</body>
+</html>
