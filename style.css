@@ -97,11 +97,11 @@ header.nav {
 .nav-links a {
   color: var(--muted);
   text-decoration: none;
-  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-family: inherit;
   font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.02em;
-  text-transform: uppercase;
+  text-transform: none;
   transition: color 0.15s ease;
 }
 
